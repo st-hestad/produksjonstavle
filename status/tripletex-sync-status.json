@@ -1,7 +1,6 @@
 {
-  "status": "ERROR",
-  "lastRun": "2026-12-04 16:24:42",
-  "durationSeconds": 51498,
-  "hostname": "mac.lan",
-  "error": "An error occurred while sending the request."
+  "status": "OK",
+  "lastRun": "2026-12-05 02:01:53",
+  "durationSeconds": 111,
+  "hostname": "sverresnmini127.lan"
 }
